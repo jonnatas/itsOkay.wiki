@@ -91,6 +91,6 @@ Cadastrar excluído.
 * **F04.US14** - Excluir exercícios.
 	Eu como administrador, desejo excluir os exercícios, para que possa organizá-los.
  
-* **F04.US15 **- Monitorar exercícios.
+* **F04.US15 ** - Monitorar exercícios.
 Eu como sistema desejo fornecer exercícios com base no estado emocional, com a finalidade de acalmar o usuário.
 
